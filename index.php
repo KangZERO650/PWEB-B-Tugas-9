@@ -7,7 +7,7 @@
 <body>
 	<header>
 		<h3>Pendaftaran Siswa Baru</h3>
-		<h1>SMK Coding</h1>
+		<h1>SMA Coding</h1>
 	</header>
 	
 	<h4>Menu</h4>
